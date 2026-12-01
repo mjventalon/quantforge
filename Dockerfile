@@ -1,7 +1,7 @@
 # quantforge web app — production image
 # Build:  docker build -t quantforge .
 # Run:    docker run -p 8501:8501 -e QUANTFORGE_CERT_SECRET=... quantforge
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
